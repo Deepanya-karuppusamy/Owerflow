@@ -1,0 +1,41 @@
+.header{
+    color: blueviolet;
+}
+.div1{
+    background-image: url(./cat.jpeg);
+    background-repeat: no-repeat;
+   height: 185px;
+   width: 285px;
+    overflow: auto ;
+}
+.div2{
+    background-image: url(./cat.jpeg);
+    background-repeat: no-repeat;
+   height: 185px;
+   width: 285px;
+    overflow:scroll ;
+
+}
+.div3{
+    background-image: url(./cat.jpeg);
+    background-repeat: no-repeat;
+   height: 185px;
+   width: 285px;
+    overflow:hidden;
+}
+.div4{
+    background-image: url(./cat.jpeg);
+    background-repeat: no-repeat;
+   height: 185px;
+   width: 285px;
+    overflow:visible;
+}
+.para{
+    color:antiquewhite;
+}
+body{
+    background-color: antiquewhite;
+}
+.hhh{
+    color: crimson;
+}
